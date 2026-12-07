@@ -1,0 +1,11 @@
+{
+  "name": "reel-remotion-skill",
+  "owner": { "name": "reel-remotion-skill" },
+  "plugins": [
+    {
+      "name": "reel-remotion-editor",
+      "source": "./",
+      "description": "Sistema de edición de videos verticales en Remotion, adaptable a cualquier marca."
+    }
+  ]
+}

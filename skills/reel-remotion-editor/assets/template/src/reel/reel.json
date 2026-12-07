@@ -1,0 +1,116 @@
+{
+  "meta": { "id": "MiReel", "fps": 30, "width": 1080, "height": 1920 },
+  "brand": {
+    "name": "Tu Marca",
+    "site": "tumarca.com",
+    "ctaLine": "DM: GUIA",
+    "tagline": "Sin promesas fáciles. Con formación y criterio.",
+    "font": "Inter, Arial, sans-serif",
+    "colors": {
+      "background": "#030712",
+      "text": "#ffffff",
+      "ink": "#050712",
+      "primary": "#ffd15d",
+      "secondary": "#39b8ff",
+      "tertiary": "#9ee493"
+    },
+    "assets": {
+      "photo": null,
+      "logo": null,
+      "music": null,
+      "voiceover": null,
+      "sfxImpact": null,
+      "sfxWhoosh": null
+    },
+    "audio": { "musicVolume": 0.2, "voiceoverVolume": 1 }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 105,
+      "type": "big-text",
+      "title": "Tu oficio está cambiando",
+      "subtitle": "Y la pregunta también cambió",
+      "emphasis": ["cambiando"],
+      "voiceover": "Tu oficio está cambiando. Y la pregunta también cambió."
+    },
+    {
+      "id": "question",
+      "duration": 210,
+      "type": "compare",
+      "title": "Ya no es solo:",
+      "emphasis": ["solo"],
+      "compare": {
+        "before": "¿Cómo consigo más clientes?",
+        "after": "¿Qué habilidad me abre más opciones?"
+      },
+      "voiceover": "Ya no es solamente cómo consigo más clientes. La pregunta real es qué habilidad abre más opciones."
+    },
+    {
+      "id": "context",
+      "duration": 240,
+      "type": "stats",
+      "accent": "secondary",
+      "title": "El mercado se mueve rápido",
+      "subtitle": "Reemplaza estas cifras por datos con fuente.",
+      "emphasis": ["rápido"],
+      "source": "Fuente: escribe aquí de dónde sale cada dato",
+      "stats": [
+        { "value": "00%", "label": "Dato uno", "detail": "período y alcance" },
+        { "value": "00%", "label": "Dato dos", "detail": "período y alcance" },
+        { "value": "00%", "label": "Dato tres", "detail": "período y alcance" }
+      ],
+      "voiceover": "Aquí va el contexto con datos reales y su fuente, dicho en una sola idea."
+    },
+    {
+      "id": "turn",
+      "duration": 150,
+      "type": "quote",
+      "title": "No es para meter miedo.",
+      "subtitle": "Es para abrir los ojos.",
+      "emphasis": ["miedo", "abrir los ojos"],
+      "voiceover": "Esto no es para meter miedo. Es para abrir los ojos."
+    },
+    {
+      "id": "skills",
+      "duration": 240,
+      "type": "list",
+      "title": "Las habilidades que hoy pesan más",
+      "emphasis": ["habilidades"],
+      "items": ["Vender con ética", "Comunicar valor", "Usar IA", "Crear comunidad"],
+      "hotItem": 2,
+      "voiceover": "Por eso vender, comunicar, usar inteligencia artificial y crear comunidad hoy valen cada vez más."
+    },
+    {
+      "id": "system",
+      "duration": 300,
+      "type": "hub",
+      "accent": "tertiary",
+      "title": "Una persona opera como equipo",
+      "emphasis": ["equipo"],
+      "hub": {
+        "center": "Tú + IA",
+        "centerDetail": "Equipo de uno",
+        "nodes": ["Contenido", "Seguimiento", "Objeciones", "Educación", "Comunidad", "Procesos"],
+        "footer": "Reemplaza por una prueba social real"
+      },
+      "voiceover": "Antes necesitabas un equipo grande. Hoy una persona puede organizar tareas, crear contenido y hacer seguimiento."
+    },
+    {
+      "id": "disclaimer",
+      "duration": 150,
+      "type": "disclaimer",
+      "title": "Sin resultados garantizados.",
+      "subtitle": "Dependen de formación, ejecución y contexto.",
+      "emphasis": ["Sin", "garantizados"],
+      "voiceover": "Sin resultados garantizados. Dependen de formación, ejecución y contexto."
+    },
+    {
+      "id": "cta",
+      "duration": 240,
+      "type": "cta",
+      "title": "tumarca.com",
+      "voiceover": "Si quieres ver el paso a paso, entra al enlace que ves en pantalla o escríbeme la palabra guía por mensaje directo."
+    }
+  ]
+}

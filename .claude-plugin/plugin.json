@@ -1,0 +1,7 @@
+{
+  "name": "reel-remotion-editor",
+  "description": "Sistema de edición de videos verticales (Reels, Shorts, TikTok) en Remotion: zona segura centrada, tipografía grande, QA por cuadros y exportes versionados.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["remotion", "reels", "shorts", "tiktok", "video"]
+}
