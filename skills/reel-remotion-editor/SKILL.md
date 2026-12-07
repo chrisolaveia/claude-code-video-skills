@@ -7,6 +7,8 @@ description: Crea, edita, renderiza y revisa videos verticales (Reels, Shorts, T
 
 Esta skill produce videos verticales de 1080×1920 a 30 fps a partir de un solo archivo de datos (`reel.json`). El código de la plantilla casi no se toca: se edita el archivo de datos, se valida, se revisan cuadros sueltos y recién entonces se renderiza el video.
 
+Para montar material grabado (eventos, testimonios) usa `recap-evento`, y para portadas con personas, `portada-vertical`.
+
 Trabaja con dos compañeras, si están instaladas: `remotion-best-practices` (de `remotion-dev/skills`) al tocar código Remotion, y la skill de guion o de marca que tenga la persona. Esta skill decide cómo se ve y cómo se produce el video; el guion decide qué se dice.
 
 ## Antes de empezar

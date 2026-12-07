@@ -53,6 +53,14 @@ Después de cualquier cambio de duración en la voz hay que reajustar las duraci
 - Barrido suave en cada cambio de escena, a volumen 0,05. Se dispara solo si `sfxWhoosh` tiene ruta.
 - Los efectos se sienten más de lo que se oyen. Si se notan, están fuertes.
 
+## Si la música se genera
+
+Pide: instrumental, sin voces ni coros, el estilo, el tempo exacto (120 bpm calza con cortes cada medio segundo), golpe desde el primer segundo, crecimiento y cierre limpio, y una duración algo mayor que la del video. Después comprueba el tempo y pásale un transcriptor para confirmar que no trae voces.
+
+## Lo que un modelo no puede juzgar
+
+Un modelo de lenguaje no escucha. Puede medir sonoridad, duración y tempo, y puede transcribir el audio final para confirmar que cada frase se entiende, pero si la música gusta, si los efectos molestan o si la voz suena natural lo decide la persona. Dilo en cada entrega en vez de afirmar que el audio quedó bien.
+
 ## Mezcla final
 
 El MP4 debe salir con AAC estéreo y una duración de audio a menos de medio segundo de la del video. Escucha el resultado en un teléfono, con parlante y con audífonos: la voz se entiende completa en ambos.

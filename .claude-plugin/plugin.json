@@ -1,7 +1,14 @@
 {
-  "name": "reel-remotion-editor",
-  "description": "Sistema de edición de videos verticales (Reels, Shorts, TikTok) en Remotion: zona segura centrada, tipografía grande, QA por cuadros y exportes versionados.",
-  "version": "1.0.0",
+  "name": "video-vertical",
+  "description": "Tres skills de video vertical para Reels, Shorts y TikTok: reels animados en Remotion, recaps de eventos con ffmpeg y Python, y portadas con personas reales.",
+  "version": "1.1.0",
   "license": "MIT",
-  "keywords": ["remotion", "reels", "shorts", "tiktok", "video"]
+  "keywords": [
+    "remotion",
+    "ffmpeg",
+    "reels",
+    "shorts",
+    "tiktok",
+    "video"
+  ]
 }

@@ -1,11 +1,13 @@
 {
-  "name": "reel-remotion-skill",
-  "owner": { "name": "reel-remotion-skill" },
+  "name": "video-vertical-skills",
+  "owner": {
+    "name": "video-vertical-skills"
+  },
   "plugins": [
     {
-      "name": "reel-remotion-editor",
+      "name": "video-vertical",
       "source": "./",
-      "description": "Sistema de edición de videos verticales en Remotion, adaptable a cualquier marca."
+      "description": "Reels en Remotion, recaps de eventos y portadas verticales, adaptables a cualquier marca."
     }
   ]
 }

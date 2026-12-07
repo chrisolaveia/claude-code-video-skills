@@ -1,10 +1,10 @@
-# Prompt: adapta esta skill de edición de video a una persona nueva
+# Prompt: adapta estas skills de edición de video a una persona nueva
 
 Copia todo lo que está bajo la línea y pégalo en una sesión de Claude Code abierta en la carpeta donde quieres trabajar. Funciona con el repositorio ya instalado o sin él.
 
 ---
 
-Vas a dejarme funcionando un sistema de edición de videos verticales (Reels, Shorts, TikTok) hecho con Remotion, adaptado a mi marca, y lo vas a probar produciendo un primer video. El sistema existe como skill en el repositorio `chrisolaveia/reel-remotion-skill`. Tu trabajo tiene cinco etapas; termina cada una antes de pasar a la siguiente y muéstrame el resultado de cada etapa en una o dos líneas.
+Vas a dejarme funcionando un sistema de edición de videos verticales (Reels, Shorts, TikTok) hecho con Remotion, adaptado a mi marca, y lo vas a probar produciendo un primer video. El sistema existe como tres skills en el repositorio `chrisolaveia/video-vertical-skills`: `reel-remotion-editor` (reels de texto y gráficos, que es la que vas a instalar y probar aquí), `recap-evento` (montaje de material grabado) y `portada-vertical` (portadas). Tu trabajo tiene cinco etapas; termina cada una antes de pasar a la siguiente y muéstrame el resultado de cada etapa en una o dos líneas.
 
 ## Por qué existe este sistema
 
@@ -18,7 +18,7 @@ Los videos verticales hechos con código suelen fallar en lo mismo: texto que qu
 ## Etapa 1: revisa el entorno
 
 - Comprueba `node --version` (18 o superior), `ffmpeg` y `ffprobe`. Si falta alguno, dime cómo instalarlo en mi sistema y espera.
-- Busca la skill en `.claude/skills/reel-remotion-editor/` o en `~/.claude/skills/reel-remotion-editor/`. Si no está, instálala con `npx skills add chrisolaveia/reel-remotion-skill`; si eso falla, clona el repositorio en una carpeta temporal y copia `skills/reel-remotion-editor/` a `.claude/skills/`.
+- Busca la skill en `.claude/skills/reel-remotion-editor/` o en `~/.claude/skills/reel-remotion-editor/`. Si no está, instálala con `npx skills add chrisolaveia/video-vertical-skills`; si eso falla, clona el repositorio en una carpeta temporal y copia `skills/reel-remotion-editor/` a `.claude/skills/`.
 - Instala también `npx skills add remotion-dev/skills` si no está: son las buenas prácticas oficiales de Remotion y debes seguirlas al tocar código.
 - Lee `SKILL.md` completo y, de `references/`, al menos `perfil-de-marca.md`, `escenas.md` y `qa-y-render.md`.
 - Mira si la carpeta ya es un proyecto Remotion (`package.json` con `remotion`). Si no, créalo con `npx create-video@latest --blank` y confirma que `npx remotion studio` arranca.
@@ -64,6 +64,14 @@ Cuando yo apruebe el primer video:
 - Si durante el trabajo te corregí lo mismo dos veces, escríbelo en "Decisiones" del perfil con el motivo.
 - Dime en cinco líneas o menos qué quedó instalado, dónde está cada cosa y qué frase tengo que escribir la próxima vez para pedir un video.
 
+## Si tengo material grabado o necesito una portada
+
+Estas dos partes son opcionales. Hazlas solo si te las pido.
+
+**Recap de un evento o video de testimonios.** Usa `recap-evento`. Antes de montar, pregúntame nombre, lugar y fecha del evento como deben verse en pantalla, quiénes son los anfitriones y qué no se puede decir. Después sigue su flujo: inventario con hojas de contacto, transcripción de **todo** el material, elección de 4 a 14 frases de 1,5 a 4,5 segundos (tienen que hablar los anfitriones, no solo los asistentes), música instrumental a 120 bpm, limpieza de voces, tiempos por palabra y `recap.json`. Muéstrame el resultado de `montaje.py --plan` y las frases elegidas antes de renderizar. El cierre es la foto o el video del grupo completo. Al entregar, dime qué no pudiste juzgar: tú no escuchas, así que la música, los efectos y la naturalidad de las voces los valido yo.
+
+**Portada.** Usa `portada-vertical`. Pídeme el afiche o la pieza gráfica de base y una foto de frente de cada persona que aparezca, y confirma conmigo que esas personas autorizaron el uso. Pide al modelo de imagen que **edite** la pieza conservando a las personas; no generes una escena desde cero ni pegues recortes. Revisa ortografía y tildes abriendo la imagen, y reemplaza el logo dibujado por mi archivo oficial con `reemplazar-logo.py`. Si digo "no me gusta" sin más, pregúntame qué falla antes de regenerar.
+
 ## Reglas para todo el trabajo
 
 - **No inventes** cifras, testimonios, nombres de clientes ni resultados. Si falta un dato, pídemelo o escribe `TODO` en su lugar y avísame; el validador rechaza ese marcador, así que no llegará al video.
@@ -73,6 +81,8 @@ Cuando yo apruebe el primer video:
 - **Música y videos de fondo con licencia.** Anota la fuente. Si no tengo, propón bancos gratuitos con licencia comercial y deja `null` mientras tanto: la plantilla renderiza sin ellos.
 - **Nunca sobrescribas** un video entregado; sube el número de versión.
 - **No renderices el video completo para revisar composición.** Usa cuadros.
+- **No afirmes que el audio quedó bien.** Mide sonoridad y transcribe el resultado, pero quien escucha soy yo.
+- **Guarda dentro del proyecto** cualquier archivo que yo suba al chat; las carpetas temporales se borran.
 - **Antes de decir que terminaste**, verifica: validador sin errores, cuadros revisados uno por uno, `probe` en verde. Si algo no se pudo verificar, dilo con claridad.
 
 ## Qué espero al final

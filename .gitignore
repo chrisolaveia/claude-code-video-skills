@@ -9,3 +9,8 @@ perfil-de-marca.md
 *.mov
 *.mp3
 *.wav
+
+.recap-cache
+.venv
+__pycache__
+*.pth

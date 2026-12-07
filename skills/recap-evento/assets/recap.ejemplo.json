@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "beat": 0.5,
+    "sfx": true,
+    "out": "out/recap-v1.mp4"
+  },
+  "brand": {
+    "logo": null,
+    "logoWidth": 360,
+    "titleLines": [
+      "NOMBRE",
+      "DEL EVENTO"
+    ],
+    "subtitle": "CIUDAD · MES AÑO",
+    "endLine": "NOS VEMOS EN EL PRÓXIMO",
+    "font": null,
+    "colors": {
+      "highlight": "#ffd15d",
+      "barStart": "#39b8ff",
+      "barEnd": "#9ee493",
+      "ink": "#050712"
+    }
+  },
+  "media": "material",
+  "voices": "voces",
+  "words": "palabras.json",
+  "music": {
+    "file": "musica.wav",
+    "offset": 0.0,
+    "low": 0.19
+  },
+  "captions": {
+    "top": 1100,
+    "height": 460,
+    "size": 92
+  },
+  "hook": [
+    {
+      "clip": "baile.mp4",
+      "at": 17.6
+    },
+    {
+      "clip": "publico.mp4",
+      "at": 6.0
+    },
+    {
+      "clip": "escenario.mp4",
+      "at": 18.4
+    },
+    {
+      "clip": "abrazo.mp4",
+      "at": 12.0
+    },
+    {
+      "clip": "baile.mp4",
+      "at": 5.0
+    },
+    {
+      "clip": "publico.mp4",
+      "at": 25.0
+    }
+  ],
+  "phrases": [
+    {
+      "clip": "anfitrion.mp4",
+      "in": 10.86,
+      "out": 15.25,
+      "tag": "open",
+      "bright": true,
+      "captions": [
+        {
+          "in": 10.86,
+          "out": 13.0,
+          "text": "ESTO NO ES|*UN EVENTO MÁS*"
+        },
+        {
+          "in": 13.0,
+          "out": 15.25,
+          "text": "ES EL COMIENZO|*DE ALGO GRANDE*"
+        }
+      ],
+      "shots": [
+        {
+          "sync": 3
+        },
+        {
+          "clip": "publico.mp4",
+          "at": 6.0,
+          "beats": 2,
+          "slow": true
+        },
+        {
+          "clip": "baile.mp4",
+          "at": 30.0,
+          "beats": 2
+        },
+        {
+          "clip": "abrazo.mp4",
+          "at": 3.0,
+          "beats": 2
+        }
+      ]
+    },
+    {
+      "clip": "testimonio-1.mp4",
+      "in": 16.6,
+      "out": 21.2,
+      "captions": [
+        {
+          "in": 16.6,
+          "out": 18.1,
+          "text": "LLEGUÉ CON DUDAS"
+        },
+        {
+          "in": 18.1,
+          "out": 21.2,
+          "text": "Y ME VOY CON|*UN PLAN CLARO*"
+        }
+      ],
+      "shots": [
+        {
+          "sync": 3
+        },
+        {
+          "clip": "escenario.mp4",
+          "at": 6.0,
+          "beats": 3
+        },
+        {
+          "photo": "mesa.jpg",
+          "beats": 2
+        },
+        {
+          "clip": "publico.mp4",
+          "at": 40.0,
+          "beats": 2
+        }
+      ]
+    },
+    {
+      "clip": "testimonio-2.mp4",
+      "in": 29.5,
+      "out": 32.9,
+      "tag": "climax",
+      "captions": [
+        {
+          "in": 29.5,
+          "out": 31.14,
+          "text": "LO MEJOR FUE|LA GENTE"
+        },
+        {
+          "in": 31.14,
+          "out": 32.9,
+          "text": "*¡VOLVERÍA|MAÑANA MISMO!*"
+        }
+      ],
+      "shots": [
+        {
+          "sync": 3
+        },
+        {
+          "clip": "baile.mp4",
+          "at": 18.6,
+          "beats": 2
+        },
+        {
+          "clip": "abrazo.mp4",
+          "at": 13.0,
+          "beats": 2
+        }
+      ]
+    },
+    {
+      "clip": "anfitrion.mp4",
+      "in": 42.78,
+      "out": 46.95,
+      "tag": "section",
+      "bright": true,
+      "captions": [
+        {
+          "in": 42.78,
+          "out": 44.4,
+          "text": "GRACIAS POR VENIR"
+        },
+        {
+          "in": 44.4,
+          "out": 46.95,
+          "text": "LO QUE VIENE|*ES AÚN MEJOR*"
+        }
+      ],
+      "shots": [
+        {
+          "sync": 4
+        },
+        {
+          "clip": "publico.mp4",
+          "at": 30.0,
+          "beats": 3,
+          "slow": true
+        },
+        {
+          "clip": "escenario.mp4",
+          "at": 3.0,
+          "beats": 2
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "pan": {
+      "photo": "grupal.jpg",
+      "beats": 6
+    },
+    "card": {
+      "photo": "grupal.jpg",
+      "beats": 10
+    }
+  }
+}

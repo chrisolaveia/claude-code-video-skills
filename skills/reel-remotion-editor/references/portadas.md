@@ -2,6 +2,8 @@
 
 Se usa cuando piden la imagen de portada del reel o el texto para generarla con un modelo de imágenes.
 
+Si la portada lleva personas reales y existe un afiche o pieza gráfica de base, usa la skill `portada-vertical`: editar una pieza existente conserva los rostros, y generar una escena desde cero casi nunca los acierta. El logo siempre se monta después desde el archivo oficial.
+
 ## Requisitos
 
 - Vertical, 1080×1920. Lo importante va en el centro: la cuadrícula del perfil recorta la portada a 4:5 o 1:1.

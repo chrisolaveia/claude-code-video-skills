@@ -66,4 +66,6 @@ Agrega al README del proyecto:
 
 ## Al entregar
 
+Si el MP4 pesa más de 30 MB y hay que enviarlo por mensajería, entrega además una copia liviana: `ffmpeg -i final.mp4 -c:v libx264 -crf 23 -maxrate 3400k -bufsize 6800k -c:a aac -b:a 128k final-ligero.mp4`.
+
 Di qué se hizo, la ruta del MP4, la duración, qué pasó la verificación y qué queda a criterio de la persona (por ejemplo, una prueba social que falta reemplazar). Si algo no se pudo verificar, dilo.
