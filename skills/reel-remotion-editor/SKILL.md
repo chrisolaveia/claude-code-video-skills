@@ -1,6 +1,6 @@
 ---
 name: reel-remotion-editor
-description: Crea, edita, renderiza y revisa videos verticales (Reels, Shorts, TikTok) en Remotion con un sistema de edición fijo: zona segura centrada, tipografía grande, fondo oscuro con motion graphics sobrios, cierre con llamada a la acción, mezcla de voz y música, QA por cuadros y exportes versionados. Usar cuando se pida un reel, short, TikTok o video vertical hecho con código, cuando haya que corregir uno existente (textos tapados por la interfaz, ritmo lento, audio desbalanceado) o cuando se quiera adaptar este sistema a una marca nueva.
+description: "Crea, edita, renderiza y revisa videos verticales (Reels, Shorts, TikTok) en Remotion con un sistema de edición fijo: zona segura centrada, tipografía grande, fondo oscuro con motion graphics sobrios, cierre con llamada a la acción, mezcla de voz y música, QA por cuadros y exportes versionados. Usar cuando se pida un reel, short, TikTok o video vertical hecho con código, cuando haya que corregir uno existente (textos tapados por la interfaz, ritmo lento, audio desbalanceado) o cuando se quiera adaptar este sistema a una marca nueva."
 ---
 
 # Editor de reels en Remotion
