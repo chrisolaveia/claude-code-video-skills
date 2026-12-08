@@ -1,5 +1,7 @@
 # video-vertical-skills
 
+Español · [English](README.en.md)
+
 Tres skills para Claude Code (y otros agentes compatibles con `SKILL.md`) que producen video vertical para Reels, Shorts y TikTok, de la idea al archivo final.
 
 | Skill | Para qué | Con qué |

@@ -1,5 +1,7 @@
 # Prompt: adapta estas skills de edición de video a una persona nueva
 
+Español · [English](PROMPT.en.md)
+
 Copia todo lo que está bajo la línea y pégalo en una sesión de Claude Code abierta en la carpeta donde quieres trabajar. Funciona con el repositorio ya instalado o sin él.
 
 ---
