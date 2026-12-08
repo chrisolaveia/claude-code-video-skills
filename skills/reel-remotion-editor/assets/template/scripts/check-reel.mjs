@@ -35,7 +35,9 @@ const TYPES = ["big-text", "quote", "compare", "stats", "list", "hub", "disclaim
 const NEEDS = { compare: "compare", stats: "stats", list: "items", hub: "hub" };
 const TITLE_WORDS = { "big-text": 6, quote: 8, compare: 8, stats: 8, list: 8, hub: 8, disclaimer: 8 };
 // Etiquetas de producción que no pueden aparecer en pantalla.
-const LABELS = /\b(todo|tbd|lorem|placeholder|hook|cta|b-?roll|scene|escena \d)\b/i;
+// TODO y TBD solo en mayúsculas: "todo" es una palabra común en español.
+const LABELS = /\b(lorem|placeholder|hook|cta|b-?roll|scene|escena \d)\b/i;
+const MARKERS = /\b(TODO|TBD)\b/;
 const ids = new Set();
 let frame = 0;
 
@@ -73,7 +75,7 @@ scenes.forEach((scene, index) => {
   ].filter(Boolean);
 
   for (const text of visible) {
-    if (LABELS.test(text)) errors.push(`${at}: etiqueta interna visible en "${text}"`);
+    if (LABELS.test(text) || MARKERS.test(text)) errors.push(`${at}: etiqueta interna visible en "${text}"`);
     if (text === scene.id) errors.push(`${at}: el id aparece como texto visible`);
     if (/^reemplaza|escribe aqu[ií]|^00%$|^dato (uno|dos|tres)$/i.test(text)) {
       warnings.push(`${at}: texto de ejemplo sin reemplazar: "${text}"`);

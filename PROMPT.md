@@ -54,7 +54,7 @@ Pregúntame el tema si no te lo di. Después:
 3. **Validación.** `node scripts/check-reel.mjs` sin errores. Lee cada aviso.
 4. **Voz.** Usa la prioridad de voz de mi perfil. Si me toca grabar, entrégame el guion con `node scripts/voiceover-script.mjs --timed` y espera el archivo. Con la locución real en mano, ajusta la duración de cada escena para que su texto entre 3–5 frames antes de su frase.
 5. **Cuadros.** `node scripts/qa.mjs stills`, abre cada imagen y aplica la lista de `references/qa-y-render.md`. Corrige y repite hasta que todas pasen. Muéstrame los cuadros.
-6. **Render.** Solo con mi aprobación de los cuadros: `npx remotion render <id> out/final/<Tema>_V1_<descripcion>.mp4 --codec=h264`, y verifica con `node scripts/qa.mjs probe`.
+6. **Render.** Solo con mi aprobación de los cuadros: `npx remotion render <id> out/final/<Tema>_V1_<descripcion>.mp4 --codec=h264`, y verifica con `node scripts/qa.mjs probe <archivo>`.
 7. **Registro.** Anota comando, salida, voz, música y cambios en el README del proyecto.
 
 ## Etapa 5: deja la skill a mi medida
@@ -62,7 +62,7 @@ Pregúntame el tema si no te lo di. Después:
 Cuando yo apruebe el primer video:
 
 - Anota su ruta en el perfil como "Video de referencia aprobado". Desde ahora es la vara para tamaños de texto, masa visual y cierre.
-- Edita la copia local de `SKILL.md`: en la sección "Firma visual" reemplaza los valores por defecto por los míos, agrega a "Lo que nunca se hace" los límites de mi rubro y ajusta la `description` del encabezado para que nombre mis temas y formatos, de modo que la skill se active sola cuando yo pida un video.
+- Edita la copia local de `SKILL.md`: en la sección "Firma visual" reemplaza los valores por defecto por los míos, agrega a "Lo que nunca se hace" los límites de mi rubro y ajusta la `description` del encabezado para que nombre mis temas y formatos, de modo que la skill se active sola cuando yo pida un video. Si la descripción tiene dos puntos seguidos de un espacio, enciérrala entre comillas dobles o la skill no cargará.
 - Si durante el trabajo te corregí lo mismo dos veces, escríbelo en "Decisiones" del perfil con el motivo.
 - Dime en cinco líneas o menos qué quedó instalado, dónde está cada cosa y qué frase tengo que escribir la próxima vez para pedir un video.
 
