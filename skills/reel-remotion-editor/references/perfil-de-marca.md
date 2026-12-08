@@ -1,6 +1,6 @@
 # Perfil de marca
 
-El perfil es un archivo `perfil-de-marca.md` en la raíz del proyecto (o junto a la skill). Se escribe una vez, con una entrevista, y de ahí salen el bloque `brand` de `reel.json`, el cierre, la voz y los límites de lo que se puede decir. Sin perfil no hay video.
+El perfil es el único lugar donde vive la marca: un archivo `perfil-de-marca.md` en la raíz del proyecto (o junto a la skill). Se escribe una vez, con una entrevista, y se actualiza cuando la persona corrige algo. De ahí salen el bloque `brand` de `reel.json`, el cierre, la voz y los límites de lo que se puede decir; `recap-evento` y `portada-vertical` también lo leen y agregan lo suyo. Nada de esto se escribe dentro del código. Sin perfil no hay video.
 
 El perfil de cada persona no se sube a este repositorio: `.gitignore` excluye `/perfil-de-marca.md` de la raíz. Este archivo de `references/` es solo la plantilla.
 
@@ -11,6 +11,8 @@ Revisa lo que ya hay: logos y fotos en `public/`, guiones, videos anteriores, el
 ## La entrevista
 
 Una sola tanda, con un valor propuesto en cada línea, para que la persona pueda contestar "sí a todo" y corregir solo lo distinto. Si habla otro idioma, traduce las preguntas (hay una versión en inglés al final) pero deja los títulos del perfil en español: la skill y el prompt los buscan por ese nombre.
+
+Lo que no se sepa queda como `pendiente`, nunca inventado; un video no se entrega con datos de marca pendientes en pantalla. Escribe el perfil con el formato de abajo y muéstraselo a la persona antes de usarlo.
 
 **Identidad**
 1. ¿Nombre de la marca o de la persona, tal como va en pantalla?
@@ -28,8 +30,8 @@ Una sola tanda, con un valor propuesto en cada línea, para que la persona pueda
 
 **Estilo**
 9. ¿Colores de marca en hex de 6 dígitos? Fondo, texto, primario, secundario y terciario. Si no hay, se usan los de la plantilla.
-10. ¿Fuente? Si no hay, Inter.
-11. ¿Idioma, variante y tratamiento? Por ejemplo español de Chile con tú, inglés de Estados Unidos.
+10. ¿Fuente? De preferencia una de Google Fonts, para que renderice igual en cualquier equipo. Si no hay, Inter.
+11. ¿Idioma, variante y tratamiento (tú, vos, usted)? Por ejemplo español neutro con tú, inglés de Estados Unidos.
 12. ¿Un video de referencia que le guste, propio o ajeno?
 
 **Voz y música**
@@ -80,8 +82,10 @@ Una sola tanda, con un valor propuesto en cada línea, para que la persona pueda
 - (se completa cuando la persona aprueba el primer video)
 
 ## Decisiones
-- (correcciones que la persona hizo dos veces, con el motivo)
+- [fecha] (correcciones que la persona hizo dos veces, con el motivo)
 ```
+
+`recap-evento` y `portada-vertical` guardan sus respuestas (evento, pieza base, personas con permiso) en secciones propias al final del mismo archivo.
 
 ## Del perfil a `reel.json`
 
@@ -122,8 +126,8 @@ Para hacer la entrevista en inglés. Las respuestas pueden quedar en inglés; lo
 
 **Style**
 9. Brand colors in 6-digit hex? Background, text, primary, secondary and tertiary. If none, the template's are used.
-10. Font? If none, Inter.
-11. Language, variant and form of address? For example US English, Chilean Spanish with "tú".
+10. Font? Preferably a Google Font, so it renders the same on any machine. If none, Inter.
+11. Language, variant and form of address? For example US English, neutral Spanish with "tú".
 12. A reference video you like, yours or someone else's?
 
 **Voice and music**

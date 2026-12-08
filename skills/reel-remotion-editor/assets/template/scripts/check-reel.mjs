@@ -36,7 +36,10 @@ const NEEDS = { compare: "compare", stats: "stats", list: "items", hub: "hub" };
 const TITLE_WORDS = { "big-text": 6, quote: 8, compare: 8, stats: 8, list: 8, hub: 8, disclaimer: 8 };
 // Etiquetas de producción que no pueden aparecer en pantalla.
 // TODO y TBD solo en mayúsculas: "todo" es una palabra común en español.
-const LABELS = /\b(lorem|placeholder|hook|cta|b-?roll|scene|escena \d)\b/i;
+// "hook" y "scene" son palabras comunes en inglés: solo cuentan como etiqueta
+// solas, con número, con dos puntos o entre corchetes ("HOOK", "Scene 3", "[hook]").
+const LABELS =
+  /\b(lorem|placeholder|cta|b-?roll)\b|\b(scene|escena) \d|^\s*(hook|scene|escena)\s*$|\b(hook|scene|escena)\s*:|\[\s*(hook|scene|escena)\b/i;
 const MARKERS = /\b(TODO|TBD)\b/;
 const ids = new Set();
 let frame = 0;
