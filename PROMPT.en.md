@@ -31,9 +31,9 @@ Vertical videos made with code tend to fail in the same ways: text covered by th
 
 Before asking, review what is already in the folder: logos or photos in `public/`, scripts, a website I mention. Do not ask what you can read.
 
-Then run the interview in `references/perfil-de-marca.md` in a single batch, translated into English, with a proposed value for every question, so I can answer "yes to all" and correct only what differs. Cover: identity (name, logo, photo, exact site), audience and offer, call to action, style (colors, font, language and form of address, reference video), voice and music, and limits (what cannot be promised, mandatory disclaimers, proof with permission).
+Then run the interview in `references/perfil-de-marca.md` in a single batch, using the English version of the questions at the end of that file, with a proposed value for every question, so I can answer "yes to all" and correct only what differs. Cover: identity (name, logo, photo, exact site), audience and offer, call to action, style (colors, font, language and form of address, reference video), voice and music, and limits (what cannot be promised, mandatory disclaimers, proof with permission).
 
-Write the result to `perfil-de-marca.md` at the project root, in the format of that reference. Keep that file name, because the skill looks for it; its content can be in English. Profile rules:
+Write the result to `perfil-de-marca.md` at the project root, in the format of that reference. Keep that file name and its section headings in Spanish ("Identidad", "Límites", "Video de referencia aprobado", "Decisiones" and the rest), because the skill and this prompt look for them; the answers can be in English. Profile rules:
 
 - No keys, passwords or personal data of my customers.
 - The site is written letter by letter as I confirm it. A misspelled domain means redoing the video.
@@ -56,7 +56,7 @@ Ask me for the topic if I did not give it. Then:
 3. **Validation.** `node scripts/check-reel.mjs` with no errors. Read every warning.
 4. **Voice.** Use the voice priority in my profile. If I have to record, give me the script with `node scripts/voiceover-script.mjs --timed` and wait for the file. With the real voiceover in hand, adjust each scene's duration so its text enters 3–5 frames before its phrase.
 5. **Frames.** `node scripts/qa.mjs stills`, open every image and apply the checklist in `references/qa-y-render.md`. Fix and repeat until all pass. Show me the frames.
-6. **Render.** Only with my approval of the frames: `npx remotion render <id> out/final/<Topic>_V1_<description>.mp4 --codec=h264`, and verify with `node scripts/qa.mjs probe`.
+6. **Render.** Only with my approval of the frames: `npx remotion render <id> out/final/<Topic>_V1_<description>.mp4 --codec=h264`, and verify with `node scripts/qa.mjs probe <file>`.
 7. **Log.** Record command, output, voice, music and changes in the project README.
 
 ## Stage 5: tailor the skill to me

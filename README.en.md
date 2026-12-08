@@ -12,7 +12,7 @@ Three skills for Claude Code (and other agents that support `SKILL.md`) that pro
 
 They carry nobody's brand. They carry the system: where text goes so the app interface does not cover it, how cuts land on the music, how audio is mixed and how the video is reviewed before export. You supply the brand in an interview that happens once.
 
-**Language.** The skills, their reference guides and the script messages are written in Spanish. Claude reads them as they are and can work with you in English: ask it to reply in English and to write your on-screen text in your language. File names and scene types in the code are in English.
+**Language.** The skills, their reference guides and the script messages are written in Spanish. Claude reads them as they are and can work with you in English: ask it to reply in English and to write your on-screen text in your language. File names and scene types in the code are in English. The brand interview includes its questions in English (`reel-remotion-editor/references/perfil-de-marca.md`).
 
 ## Install
 
