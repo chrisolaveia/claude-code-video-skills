@@ -1,4 +1,4 @@
-# video-vertical-skills
+# claude-code-video-skills
 
 [Español](README.md) · English
 
@@ -19,14 +19,14 @@ They carry nobody's brand. They carry the system: where text goes so the app int
 With the skills installer (Claude Code, Codex, Cursor and others):
 
 ```bash
-npx skills add chrisolaveia/video-vertical-skills
+npx skills add chrisolaveia/claude-code-video-skills
 ```
 
 As a Claude Code plugin, inside a session:
 
 ```text
-/plugin marketplace add chrisolaveia/video-vertical-skills
-/plugin install video-vertical@video-vertical-skills
+/plugin marketplace add chrisolaveia/claude-code-video-skills
+/plugin install video-vertical@claude-code-video-skills
 ```
 
 By hand: copy the folders in `skills/` to `.claude/skills/` in your project or to `~/.claude/skills/`.
@@ -122,6 +122,15 @@ python scripts/reemplazar-logo.py portada.png logo.png portada-final.jpg --caja 
 - `ffmpeg` and `ffprobe`.
 - Reel: Node 18 or later and a Remotion 4 project (`npx create-video@latest --blank`).
 - Recap and cover: Python 3.10 or later with Pillow; the remaining packages are listed in the environments table of `recap-evento`.
+
+## Author
+
+Created by **Chris Olave**.
+
+- Website: [chrisolave.app](https://chrisolave.app)
+- Instagram: [@chrisolave](https://www.instagram.com/chrisolave/)
+- YouTube: [@chrisolave](https://www.youtube.com/@chrisolave)
+- Academy (in Spanish): [mentesconia.com](https://mentesconia.com)
 
 ## License
 

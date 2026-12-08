@@ -1,7 +1,7 @@
 {
-  "name": "video-vertical-skills",
+  "name": "claude-code-video-skills",
   "owner": {
-    "name": "video-vertical-skills"
+    "name": "Chris Olave"
   },
   "plugins": [
     {

@@ -6,7 +6,7 @@ Copy everything below the line and paste it into a Claude Code session opened in
 
 ---
 
-You are going to leave me with a working system for editing vertical videos (Reels, Shorts, TikTok) built with Remotion, adapted to my brand, and you will prove it by producing a first video. The system exists as three skills in the repository `chrisolaveia/video-vertical-skills`: `reel-remotion-editor` (text and motion-graphics reels, which is the one you will install and test here), `recap-evento` (editing recorded footage) and `portada-vertical` (covers). Your work has five stages; finish each one before moving to the next and show me the result of each stage in one or two lines.
+You are going to leave me with a working system for editing vertical videos (Reels, Shorts, TikTok) built with Remotion, adapted to my brand, and you will prove it by producing a first video. The system exists as three skills in the repository `chrisolaveia/claude-code-video-skills`: `reel-remotion-editor` (text and motion-graphics reels, which is the one you will install and test here), `recap-evento` (editing recorded footage) and `portada-vertical` (covers). Your work has five stages; finish each one before moving to the next and show me the result of each stage in one or two lines.
 
 The skills and their reference guides are written in Spanish. Read them as they are, but talk to me in English, and write everything that appears on screen or in the voiceover in the language I confirm in the brand interview.
 
@@ -22,7 +22,7 @@ Vertical videos made with code tend to fail in the same ways: text covered by th
 ## Stage 1: check the environment
 
 - Check `node --version` (18 or later), `ffmpeg` and `ffprobe`. If any is missing, tell me how to install it on my system and wait.
-- Look for the skill in `.claude/skills/reel-remotion-editor/` or `~/.claude/skills/reel-remotion-editor/`. If it is not there, install it with `npx skills add chrisolaveia/video-vertical-skills`; if that fails, clone the repository into a temporary folder and copy `skills/reel-remotion-editor/` to `.claude/skills/`.
+- Look for the skill in `.claude/skills/reel-remotion-editor/` or `~/.claude/skills/reel-remotion-editor/`. If it is not there, install it with `npx skills add chrisolaveia/claude-code-video-skills`; if that fails, clone the repository into a temporary folder and copy `skills/reel-remotion-editor/` to `.claude/skills/`.
 - Also run `npx skills add remotion-dev/skills` if it is not installed: those are the official Remotion best practices and you must follow them when touching code.
 - Read `SKILL.md` in full and, from `references/`, at least `perfil-de-marca.md`, `escenas.md` and `qa-y-render.md`.
 - See whether the folder is already a Remotion project (`package.json` with `remotion`). If not, create it with `npx create-video@latest --blank` and confirm that `npx remotion studio` starts.
