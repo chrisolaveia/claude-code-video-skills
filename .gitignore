@@ -5,7 +5,6 @@ dist
 .env
 .env.*
 perfil-de-marca.md
-!skills/reel-remotion-editor/references/perfil-de-marca.md
 *.mp4
 *.mov
 *.mp3
