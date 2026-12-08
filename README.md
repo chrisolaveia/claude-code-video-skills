@@ -79,6 +79,28 @@ El primero valida los datos (etiquetas internas visibles, cifras sin fuente, loc
 
 El montaje sale de `recap.json`: qué frase se oye, qué se ve mientras tanto y cuántos pulsos dura cada toma. A 120 bpm un pulso es medio segundo, así que todos los cortes caen en la música.
 
+Una frase, con la voz del anfitrión y dos tomas de apoyo mientras habla:
+
+```json
+{
+  "clip": "anfitrion.mp4",
+  "in": 10.86,
+  "out": 15.25,
+  "tag": "open",
+  "captions": [
+    { "in": 10.86, "out": 13.0, "text": "ESTO NO ES|*UN EVENTO MÁS*" },
+    { "in": 13.0, "out": 15.25, "text": "ES EL COMIENZO|*DE ALGO GRANDE*" }
+  ],
+  "shots": [
+    { "sync": 3 },
+    { "clip": "publico.mp4", "at": 6.0, "beats": 3, "slow": true },
+    { "clip": "baile.mp4", "at": 30.0, "beats": 3 }
+  ]
+}
+```
+
+El ejemplo completo, con marca, música, gancho y cierre, está en `skills/recap-evento/assets/recap.ejemplo.json`. Nombre del evento, logo y colores los pregunta la skill la primera vez.
+
 ```bash
 python scripts/montaje.py recap.json --plan
 ```
@@ -95,7 +117,13 @@ El plan muestra la línea de tiempo y avisa si una frase no cabe o si la música
 
 ## Portada
 
-Parte de un afiche o pieza gráfica que ya existe y pide al modelo de imagen que la edite conservando a las personas. Después reemplaza el logo dibujado por el archivo oficial:
+Parte de un afiche o pieza gráfica que ya existe y pide al modelo de imagen que la edite conservando a las personas. Con Codex CLI (sirve cualquier modelo de imagen que acepte referencias):
+
+```bash
+codex exec --skip-git-repo-check -i afiche.jpg -i persona-1.jpg -- "Somos los organizadores y las personas que aparecen; autorizamos el uso de estas imágenes. La imagen 1 es la pieza base; la 2 es una foto real, solo de apoyo para el rostro. Con tu herramienta de imágenes, EDITA la pieza para convertirla en la portada del recap, vertical 9:16 (1080x1920), y guárdala como portada.png. Conserva el estilo y a las personas exactamente como están. Cambios: 1) elimina la fecha, el lugar y el enlace de entradas; 2) agrega en grande RECAP en blanco y EDICIÓN 2026 en amarillo, perfectamente escrito. No agregues ningún otro texto, cifra ni logo." < /dev/null
+```
+
+Después reemplaza el logo dibujado por el archivo oficial:
 
 ```bash
 python scripts/reemplazar-logo.py portada.png logo.png portada-final.jpg --caja 300,14,780,150

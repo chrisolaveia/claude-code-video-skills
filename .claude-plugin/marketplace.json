@@ -7,7 +7,8 @@
     {
       "name": "video-vertical",
       "source": "./",
-      "description": "Reels en Remotion, recaps de eventos y portadas verticales, adaptables a cualquier marca."
+      "description": "Reels en Remotion (reel-remotion-editor), recaps de eventos (recap-evento) y portadas verticales (portada-vertical), adaptables a cualquier marca.",
+      "version": "1.2.0"
     }
   ]
 }
