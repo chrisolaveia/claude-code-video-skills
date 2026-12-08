@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "out": "out/clips-v1"
+  },
+  "brand": {
+    "font": null,
+    "colors": {
+      "highlight": "#ffd15d",
+      "ink": "#050712"
+    }
+  },
+  "source": "charla.mp4",
+  "voice": null,
+  "words": "palabras.json",
+  "limits": {
+    "min": 15,
+    "max": 90
+  },
+  "frame": {
+    "mode": "recorte",
+    "x": 0.5,
+    "top": 520
+  },
+  "captions": {
+    "top": 1180,
+    "height": 420,
+    "size": 84,
+    "maxWords": 3
+  },
+  "clips": [
+    {
+      "id": "01-instrucciones",
+      "message": "Nadie lee las instrucciones, así que el diseño tiene que explicarse solo.",
+      "hook": {
+        "type": "natural"
+      },
+      "segments": [
+        {
+          "in": 0.0,
+          "out": 15.2
+        }
+      ],
+      "emphasis": ["instrucciones"],
+      "cover": {
+        "concept": "la persona rompe un manual gigante de instrucciones y deja caer las hojas",
+        "world": "oficina luminosa",
+        "palette": "amarillo y azul de la marca"
+      }
+    },
+    {
+      "id": "02-contexto",
+      "message": "El contexto pesa más que el dato.",
+      "hook": {
+        "type": "texto",
+        "text": "EL DATO NO ES *LO QUE IMPORTA*",
+        "seconds": 3
+      },
+      "segments": [
+        {
+          "in": 23.55,
+          "out": 31.6
+        },
+        {
+          "in": 39.4,
+          "out": 47.5,
+          "frame": {
+            "x": 0.35
+          }
+        }
+      ],
+      "emphasis": ["contexto"],
+      "cover": {
+        "concept": "la persona sostiene una lupa sobre un mapa enorme que la rodea",
+        "world": "sala de mapas"
+      }
+    },
+    {
+      "id": "03-cambio",
+      "message": "Todo cambia rápido; lo que sirve es aprender a cambiar.",
+      "hook": {
+        "type": "voz",
+        "file": "gancho.wav",
+        "text": "Esto te va a ahorrar un año",
+        "at": 60.0
+      },
+      "frame": {
+        "mode": "fondo"
+      },
+      "segments": [
+        {
+          "in": 63.4,
+          "out": 79.3
+        }
+      ],
+      "cover": {
+        "concept": "la persona empuja un reloj de arena gigante que se da vuelta",
+        "world": "desierto al atardecer"
+      }
+    }
+  ]
+}

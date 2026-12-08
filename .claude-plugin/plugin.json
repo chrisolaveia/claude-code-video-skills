@@ -1,7 +1,7 @@
 {
   "name": "video-vertical",
-  "description": "Tres skills de video vertical para Reels, Shorts y TikTok: reels animados en Remotion, recaps de eventos con ffmpeg y Python, y portadas con personas reales.",
-  "version": "1.1.0",
+  "description": "Cuatro skills de video vertical para Reels, Shorts y TikTok: reels animados en Remotion, recaps de eventos y clips de charlas con ffmpeg y Python, y portadas con personas reales.",
+  "version": "1.2.0",
   "license": "MIT",
   "keywords": [
     "remotion",
