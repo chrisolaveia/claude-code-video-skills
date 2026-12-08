@@ -2,12 +2,13 @@
 
 [Español](README.md) · English
 
-Three skills for Claude Code (and other agents that support `SKILL.md`) that produce vertical video for Reels, Shorts and TikTok, from the idea to the final file.
+Four skills for Claude Code (and other agents that support `SKILL.md`) that produce vertical video for Reels, Shorts and TikTok, from the idea to the final file.
 
 | Skill | What it is for | Built on |
 |---|---|---|
 | [`reel-remotion-editor`](skills/reel-remotion-editor/SKILL.md) | Text and motion-graphics reels: hook, figures, lists, diagrams and closing card | [Remotion](https://www.remotion.dev) |
 | [`recap-evento`](skills/recap-evento/SKILL.md) | Event recaps and testimonial videos from recorded footage | ffmpeg + Python |
+| [`clips-charla`](skills/clips-charla/SKILL.md) | Vertical clips from a long talk, conference or podcast, each with its own hook and cover | ffmpeg + Python |
 | [`portada-vertical`](skills/portada-vertical/SKILL.md) | 9:16 covers with real people and the official logo | An image model + Pillow |
 
 They carry nobody's brand. They carry the system: where text goes so the app interface does not cover it, how cuts land on the music, how audio is mixed and how the video is reviewed before export. You supply the brand in an interview that happens once.
@@ -45,6 +46,7 @@ If the skills are already installed, just ask:
 
 - "Make me a 30-second reel about …"
 - "Build a recap from the videos in this folder."
+- "Cut clips from this one-hour conference talk."
 - "I need the cover for this video; here is the poster."
 
 ## Reel in Remotion
@@ -95,6 +97,24 @@ python scripts/verificar.py out/recap-v1.mp4
 
 The plan prints the timeline and warns if a phrase does not fit or the music runs short. The edit renders with word-by-word captions, music that ducks under voices and sound effects on section changes; `--ligero` also writes a lighter copy for messaging apps. The check reviews format and loudness and leaves a contact sheet.
 
+## Clips from a talk
+
+The cuts come from `clips.json`: each clip's message in one sentence, its segments of the talk, the hook type and the idea for its cover. The hook is looked for inside the talk first; text or voice is added only when there is none.
+
+```bash
+python scripts/cortar-clips.py clips.json --plan
+```
+
+```bash
+python scripts/cortar-clips.py clips.json
+```
+
+```bash
+python scripts/cortar-clips.py clips.json --portadas
+```
+
+The plan prints each clip's text and its first 3 seconds so you can check that the message stands on its own, and warns when a cut splits a word, when a clip ends mid-idea or when two covers repeat an idea. The render reframes to vertical, adds word-by-word captions and normalizes the voice. `--portadas` saves real frames of the speaker and one instruction per clip so the image model builds a different cover for each one.
+
 ## Cover
 
 It starts from a poster or graphic that already exists and asks the image model to edit it while keeping the people. Then it replaces the drawn logo with the official file:
@@ -115,13 +135,14 @@ python scripts/reemplazar-logo.py portada.png logo.png portada-final.jpg --caja 
 |---|---|
 | Remotion template, validator, QA stills and probe | Tested with Remotion 4.0.448, React 19 and Node 26 |
 | `montaje.py`, `tempo.py`, `efectos-sonido.py`, `inventario.py`, `verificar.py`, `reemplazar-logo.py` | Tested end to end with synthetic material on macOS |
+| `cortar-clips.py` | Tested end to end with synthetic material on Linux (ffmpeg 6, Pillow 13): plan, the three hook types, both framings and covers |
 | `transcribir.py`, `limpiar-voces.py`, `alinear-palabras.py`, `escalar.py` | Adapted from scripts used in a real project; this generic version has not been run again |
 
 ## Requirements
 
 - `ffmpeg` and `ffprobe`.
 - Reel: Node 18 or later and a Remotion 4 project (`npx create-video@latest --blank`).
-- Recap and cover: Python 3.10 or later with Pillow; the remaining packages are listed in the environments table of `recap-evento`.
+- Recap, clips and cover: Python 3.10 or later with Pillow; the remaining packages are listed in the environments table of `recap-evento`.
 
 ## License
 
