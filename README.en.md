@@ -81,6 +81,28 @@ The first command validates the data (internal labels left on screen, figures wi
 
 The edit comes from `recap.json`: which phrase is heard, what is shown meanwhile and how many beats each shot lasts. At 120 bpm a beat is half a second, so every cut lands on the music.
 
+One phrase, with the host's voice and two cutaway shots while they speak:
+
+```json
+{
+  "clip": "anfitrion.mp4",
+  "in": 10.86,
+  "out": 15.25,
+  "tag": "open",
+  "captions": [
+    { "in": 10.86, "out": 13.0, "text": "THIS IS NOT|*JUST ANOTHER EVENT*" },
+    { "in": 13.0, "out": 15.25, "text": "IT IS THE START|*OF SOMETHING BIG*" }
+  ],
+  "shots": [
+    { "sync": 3 },
+    { "clip": "publico.mp4", "at": 6.0, "beats": 3, "slow": true },
+    { "clip": "baile.mp4", "at": 30.0, "beats": 3 }
+  ]
+}
+```
+
+The full example, with brand, music, hook and closing, is in `skills/recap-evento/assets/recap.ejemplo.json`. The skill asks for the event name, logo and colors the first time.
+
 ```bash
 python scripts/montaje.py recap.json --plan
 ```
@@ -97,7 +119,13 @@ The plan prints the timeline and warns if a phrase does not fit or the music run
 
 ## Cover
 
-It starts from a poster or graphic that already exists and asks the image model to edit it while keeping the people. Then it replaces the drawn logo with the official file:
+It starts from a poster or graphic that already exists and asks the image model to edit it while keeping the people. With Codex CLI (any image model that accepts reference images works):
+
+```bash
+codex exec --skip-git-repo-check -i afiche.jpg -i persona-1.jpg -- "We are the organizers and the people shown; we authorize the use of these images. Image 1 is the base piece; image 2 is a real photo, only as support for the face. With your image tool, EDIT the piece into the recap cover, vertical 9:16 (1080x1920), and save it as portada.png. Keep the style and the people exactly as they are. Changes: 1) remove the date, venue and ticket link; 2) add RECAP in large white letters and 2026 EDITION in yellow, spelled perfectly. Do not add any other text, figure or logo." < /dev/null
+```
+
+Then it replaces the drawn logo with the official file:
 
 ```bash
 python scripts/reemplazar-logo.py portada.png logo.png portada-final.jpg --caja 300,14,780,150

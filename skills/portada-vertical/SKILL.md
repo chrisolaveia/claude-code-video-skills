@@ -21,6 +21,19 @@ Resultado de diez intentos sobre una misma portada, de los que se aprobó uno:
 
 De ahí salen dos reglas: **editar antes que generar** y **el logo siempre es el archivo oficial**, montado después con `scripts/reemplazar-logo.py`.
 
+## Lo primero: qué preguntar
+
+Si existe `perfil-de-marca.md`, léelo. Lo que falte se pregunta una vez, en una sola tanda:
+
+- La pieza base: afiche, flyer o gráfica oficial de la que parte la portada.
+- Logo oficial en PNG transparente.
+- Colores de marca y tono (sobrio, festivo, institucional…).
+- El texto nuevo de la portada, tal como debe leerse, y qué textos de la pieza base hay que quitar.
+- Quiénes aparecen, si autorizaron el uso de su imagen y si sus nombres van en pantalla. Solo los confirmados.
+- Qué modelo de imagen hay disponible. Sirve cualquiera que acepte imágenes de referencia y pueda editar; abajo se usa Codex CLI como ejemplo.
+
+Guarda las respuestas en `perfil-de-marca.md` para no volver a preguntarlas.
+
 ## Reglas fijas
 
 - 1080×1920. Lo importante al centro: la cuadrícula del perfil recorta la portada.
